@@ -205,10 +205,10 @@ export const EXPERIENCE: ExperienceEntry[] = [
   {
     company: "SchoolOrbit",
     role: "Founder & Lead Engineer",
-    period: "2022 — Present",
+    period: "Started 2022",
     location: "Nigeria",
     highlights: [
-      "Founded and built a school management platform used to streamline attendance, academics, fees, and staff operations for schools.",
+      "Founded and built a school management platform to streamline attendance, academics, fees, and staff operations for schools.",
       "Led product direction, architecture, and delivery across web and mobile surfaces.",
       "Designed role-based workflows so administrators spend less time on paperwork and more on education outcomes.",
     ],

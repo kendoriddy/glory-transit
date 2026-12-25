@@ -10,7 +10,7 @@ Kenny's work spans three pillars, each with its own dedicated site:
 - **Writing** (Medium) — Technical articles and learning in public.
 
 ## Entrepreneurial work
-- **SchoolOrbit** — CEO and founder. Edtech platform helping schools automate administration so teachers can focus on teaching. Website: schoolorbit.ng
+- **SchoolOrbit** — Founder. Built an edtech platform to help schools automate administration so teachers could focus on teaching.
 
 ## Contact
 - Email: onifkay@gmail.com

@@ -35,7 +35,7 @@ Add `links.repo` only when the repository is public:
 
 ```ts
 links: {
-  site: "https://schoolorbit.ng",
-  repo: "https://github.com/your-org/schoolorbit",
+  site: "https://example.com",
+  repo: "https://github.com/your-org/your-project",
 },
 ```

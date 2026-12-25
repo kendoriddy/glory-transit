@@ -76,7 +76,6 @@ const jsonLd = {
     "https://github.com/kendoriddy",
     "https://www.linkedin.com/in/kehindeonifade/",
     "https://medium.com/@onifkay",
-    SITE_URLS.schoolorbit,
   ],
 };
 

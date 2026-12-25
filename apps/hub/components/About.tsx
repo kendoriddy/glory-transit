@@ -42,16 +42,8 @@ export default function About() {
         </div>
         <div className="space-y-6">
           <p>
-            I founded{" "}
-            <a
-              href="https://schoolorbit.ng"
-              className="text-accent underline-offset-4 hover:underline"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              SchoolOrbit
-            </a>{" "}
-            after seeing how much time schools lose to administrative friction.
+            I founded SchoolOrbit after seeing how much time schools lose to
+            administrative friction.
             The goal was never to add another dashboard — it was to give
             teachers their time back and give administrators one place to run
             their school.
