@@ -11,7 +11,6 @@ export const SITE_URLS = {
   defend: "https://defend.kennyonifade.com",
   cyberLegacy: "https://cyber.kennyonifade.com",
   medium: "https://medium.com/@onifkay",
-  schoolorbit: "https://schoolorbit.ng",
   plugiq: "https://plugiq.io",
   tailorflow: "https://tailorflow.kennyonifade.com/",
   mariken: "https://mariken.kennyonifade.com/",

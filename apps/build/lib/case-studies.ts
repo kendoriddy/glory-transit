@@ -86,12 +86,9 @@ export const caseStudies: CaseStudy[] = [
     tagline:
       "An all-in-one school operating system — product, engineering, and long-term execution for educators.",
     category: "SaaS · EdTech · Founder Project",
+    timeline: "Started 2022",
     flagship: true,
     role: "Founder & Lead Engineer",
-    links: {
-      site: SITE_URLS.schoolorbit,
-      siteLabel: "schoolorbit.ng",
-    },
     images: {
       hero: "/projects/schoolorbit/hero.png",
       heroAlt: "SchoolOrbit school management dashboard",
